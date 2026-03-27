@@ -1,0 +1,60 @@
+[
+    {
+        "name": "malloc",
+        "qualified_name": "/usr/include/stdlib.h::539::malloc",
+        "requires": {
+            "arg0": {
+                "assertions": [
+                    {
+                        "dimension": "MemoryStatus",
+                        "state": "Init"
+                    }
+                ]
+            }
+        },
+        "results": [
+            {
+                "id": 1,
+                "condition": {
+                    "op": "EQ",
+                    "value": "NULL"
+                },
+                "effect": {
+                    "retVal": {
+                        "assertions": [
+                            {
+                                "dimension": "PointerStatus",
+                                "state": "NULL"
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 0,
+                "condition": {
+                    "op": "NEQ",
+                    "value": "NULL"
+                },
+                "effect": {
+                    "retVal": {
+                        "assertions": [
+                            {
+                                "dimension": "PointerStatus",
+                                "state": "Valid"
+                            },
+                            {
+                                "dimension": "MemoryStatus",
+                                "state": "Uninit"
+                            },
+                            {
+                                "dimension": "AllocationType",
+                                "state": "Heap"
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+]

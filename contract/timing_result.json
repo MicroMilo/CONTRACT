@@ -1,0 +1,8 @@
+{
+    "/root/CONTRACT/test_case": {
+        "step0_cleanup": 0.0010313987731933594,
+        "step1_parse_function": 0.16127657890319824,
+        "step2_generate_spec": 0.7171764373779297,
+        "step3_propagate_analysis": 2.5006401538848877
+    }
+}

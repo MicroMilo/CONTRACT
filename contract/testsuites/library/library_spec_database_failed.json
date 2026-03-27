@@ -1,0 +1,41 @@
+[
+    {
+        "call_source_line": "printf(\"\u6a21\u5f0f %dx%d \u5df2\u6dfb\u52a0\u5230\u94fe\u8868\\n\", mode->width, mode->height)",
+        "declare_source_line": "extern int printf (const char *__restrict __format, ...);",
+        "header_path": "/usr/include/stdio.h",
+        "lineno": 332,
+        "name": "printf",
+        "parameters": [
+            "const char *__restrict"
+        ],
+        "qualified_name": "/usr/include/stdio.h::332::printf",
+        "return_type": "int",
+        "comment": "/* Write formatted output to stdout.\n\n   This function is a possible cancellation point and therefore not\n   marked with __THROW.  */"
+    },
+    {
+        "call_source_line": "malloc(sizeof(*mode))",
+        "declare_source_line": "extern void *malloc (size_t __size) __THROW __attribute_malloc__",
+        "header_path": "/usr/include/stdlib.h",
+        "lineno": 539,
+        "name": "malloc",
+        "parameters": [
+            "size_t"
+        ],
+        "qualified_name": "/usr/include/stdlib.h::539::malloc",
+        "return_type": "void *",
+        "comment": "/* Allocate SIZE bytes of memory.  */\n\n#endif\t/* Use misc or X/Open.  */\n# endif\t/* Use misc.  */"
+    },
+    {
+        "call_source_line": "perror(\"malloc failed\")",
+        "declare_source_line": "extern void perror (const char *__s);",
+        "header_path": "/usr/include/stdio.h",
+        "lineno": 775,
+        "name": "perror",
+        "parameters": [
+            "const char *"
+        ],
+        "qualified_name": "/usr/include/stdio.h::775::perror",
+        "return_type": "void",
+        "comment": "/* Print a message describing the meaning of the value of errno.\n\n   This function is a possible cancellation point and therefore not\n   marked with __THROW.  */"
+    }
+]

@@ -1,0 +1,16 @@
+{"return_type": "void", "funcname": "list_add_tail", "params": "struct list_head *@new,struct list_head *@head", "file": "test.c", "begin": [48, 1], "end": [55, 1], "is_definition": true}
+{"return_type": "void", "funcname": "drm_mode_probed_add", "params": "struct drm_connector *@connector,struct drm_display_mode *@mode", "file": "test.c", "begin": [59, 1], "end": [65, 1], "is_definition": true}
+	{"return_type": "void", "funcname": "list_add_tail", "params": "struct list_head *@new,struct list_head *@head", "file": "test.c", "begin": [48, 1], "end": [55, 1], "call_source_line": [63, 5], "is_definition": true}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [64, 5]}
+{"return_type": "struct drm_display_mode *", "funcname": "drm_cvt_mode", "params": "int@w,int@h", "file": "test.c", "begin": [69, 1], "end": [91, 1], "is_definition": true}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [89, 5]}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [73, 9]}
+	{"return_type": "void *", "funcname": "malloc", "params": "unsigned long@__size", "file": "/usr/include/stdlib.h", "begin": [539, 1], "end": [539, 45], "call_source_line": [78, 63]}
+	{"return_type": "void", "funcname": "perror", "params": "const char *@__s", "file": "/usr/include/stdio.h", "begin": [775, 1], "end": [775, 36], "call_source_line": [80, 9]}
+{"return_type": "void", "funcname": "print_probed_modes", "params": "struct drm_connector *@connector", "file": "test.c", "begin": [94, 1], "end": [107, 1], "is_definition": true}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [98, 5]}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [106, 5]}
+	{"return_type": "int", "funcname": "printf", "params": "const char *@__format", "file": "/usr/include/stdio.h", "begin": [332, 1], "end": [332, 56], "call_source_line": [104, 9]}
+{"return_type": "int", "funcname": "test", "params": "struct common_mode *@modes,int@len", "file": "test.c", "begin": [115, 1], "end": [138, 1], "is_definition": true}
+	{"return_type": "void", "funcname": "drm_mode_probed_add", "params": "struct drm_connector *@connector,struct drm_display_mode *@mode", "file": "test.c", "begin": [59, 1], "end": [65, 1], "call_source_line": [134, 9], "is_definition": true}
+	{"return_type": "struct drm_display_mode *", "funcname": "drm_cvt_mode", "params": "int@w,int@h", "file": "test.c", "begin": [69, 1], "end": [91, 1], "call_source_line": [127, 16], "is_definition": true}

@@ -1,0 +1,5 @@
+{
+  "test.c::48::list_add_tail": "test.c::48::list_add_tail",
+  "test.c::59::drm_mode_probed_add": "test.c::59::drm_mode_probed_add",
+  "test.c::69::drm_cvt_mode": "test.c::69::drm_cvt_mode"
+}

@@ -1,0 +1,96 @@
+[
+    {
+        "name": "list_add_tail",
+        "qualified_name": "/root/CONTRACT/test_case/test.c::48::list_add_tail",
+        "requires": {
+            "arg0": {
+                "assertions": [
+                    {
+                        "dimension": "PointerStatus",
+                        "state": "VALID"
+                    }
+                ]
+            },
+            "arg1": {
+                "assertions": [
+                    {
+                        "dimension": "PointerStatus",
+                        "state": "VALID"
+                    }
+                ]
+            }
+        },
+        "results": [
+            {
+                "condition": {},
+                "effect": {},
+                "id": 0
+            }
+        ]
+    },
+    {
+        "name": "drm_cvt_mode",
+        "qualified_name": "/root/CONTRACT/test_case/test.c::69::drm_cvt_mode",
+        "requires": {},
+        "results": [
+            {
+                "condition": {
+                    "op": "EQ",
+                    "value": "NULL"
+                },
+                "effect": {
+                    "retVal": {
+                        "assertions": [
+                            {
+                                "dimension": "PointerStatus",
+                                "state": "NULL"
+                            }
+                        ]
+                    }
+                },
+                "id": 0
+            }
+        ]
+    },
+    {
+        "name": "drm_mode_probed_add",
+        "qualified_name": "/root/CONTRACT/test_case/test.c::59::drm_mode_probed_add",
+        "requires": {
+            "arg0": {
+                "assertions": [
+                    {
+                        "dimension": "PointerStatus",
+                        "state": "VALID"
+                    }
+                ]
+            },
+            "arg1": {
+                "assertions": [
+                    {
+                        "dimension": "PointerStatus",
+                        "state": "VALID"
+                    }
+                ]
+            }
+        },
+        "results": [
+            {
+                "condition": {},
+                "effect": {},
+                "id": 0
+            }
+        ]
+    },
+    {
+        "name": "test",
+        "qualified_name": "/root/CONTRACT/test_case/test.c::115::test",
+        "requires": {},
+        "results": [
+            {
+                "condition": {},
+                "effect": {},
+                "id": 0
+            }
+        ]
+    }
+]

@@ -1,0 +1,4 @@
+api:
+  key: <API-KEY>
+  url: https://api.deepseek.com
+  model: deepseek-chat

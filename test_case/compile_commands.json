@@ -1,0 +1,7 @@
+[
+    {
+        "directory": "/root/CONTRACT/test_case",
+        "command": "clang -c test.c -o test.o",
+        "file": "test.c"
+    }
+]
