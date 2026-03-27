@@ -108,7 +108,6 @@ def step3_propagate_analysis():
     with open("static_analyzer.cfg", "r") as f:
         cfg_cmd = f.read().strip()
 
-    clang_plugin_dir_17 = "/root/llvm-project-17.0.1.src/build/lib/"
     analyzer_plugin = clang_plugin_dir_17 + "StringBasedChecker.so"
     cfg_cmd += f" -Xclang -analyze -Xclang -load -Xclang {analyzer_plugin} -Xclang -analyzer-checker=security.StringBasedChecker"
     cfg_cmd += f" -Xclang -analyzer-config -Xclang security.StringBasedChecker:LibrarySpecFile=/root/llvm-project-16.0.0.src/cova/testsuites/library/library_spec_database.json"

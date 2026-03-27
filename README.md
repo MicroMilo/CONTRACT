@@ -25,6 +25,8 @@ Output: HTML bug report
 
 ## How to Run
 
+config the path in `config.py` and `config.yaml` for the llvm and the API key first.
+
 ```bash
 cd contract
 python run.py --project_dir /path/to/target/project 

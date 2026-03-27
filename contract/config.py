@@ -12,6 +12,7 @@ import os
 
 # file location
 clang_plugin_dir = "/root/llvm-project-16.0.0.src/build/lib/"
+clang_plugin_dir_17 = "/root/llvm-project-17.0.1.src/build/lib/"
 
     # extract-funcs
 working_dir = os.getcwd()
